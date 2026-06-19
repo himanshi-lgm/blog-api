@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "test post",
+    "content": "hello",
+    "author": "you"
+  },
+  {
+    "id": 2,
+    "title": "learning express",
+    "content": "this is my second blog post",
+    "author": "john"
+  },
+  {
+    "id": 3,
+    "title": "test post",
+    "content": "hello",
+    "author": "you"
+  }
+]
